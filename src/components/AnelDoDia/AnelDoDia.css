@@ -1,0 +1,35 @@
+.anel {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.anel svg {
+  display: block;
+  overflow: visible;
+}
+
+.anel__vazio {
+  stroke: var(--color-border);
+}
+
+.anel__trilho {
+  stroke: var(--cor);
+  opacity: 0.17;
+}
+
+:root[data-tema="escuro"] .anel__trilho {
+  opacity: 0.22;
+}
+
+.anel__progresso {
+  stroke: var(--cor);
+  transition: stroke-dasharray 420ms cubic-bezier(0.3, 0.7, 0.2, 1), opacity 200ms ease;
+}
+
+.anel__centro {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+}

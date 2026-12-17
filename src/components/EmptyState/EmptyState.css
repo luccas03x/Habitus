@@ -1,0 +1,21 @@
+.vazio {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 44px 24px;
+  text-align: center;
+}
+
+.vazio h2 {
+  margin-top: 8px;
+  font-size: 1.25rem;
+}
+
+.vazio p {
+  max-width: 42ch;
+  color: var(--color-text-soft);
+}
+
+.vazio .botao {
+  margin-top: 10px;
+}

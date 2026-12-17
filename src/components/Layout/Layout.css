@@ -1,0 +1,64 @@
+.layout__conteudo {
+  width: min(1180px, 100%);
+  margin-left: var(--sidebar-width);
+  padding: 44px 48px 64px;
+}
+
+@media (min-width: 1500px) {
+  .layout__conteudo {
+    margin-left: calc(var(--sidebar-width) + (100vw - var(--sidebar-width) - 1180px) / 2);
+  }
+}
+
+.layout__topo {
+  display: none;
+}
+
+.layout__fundo {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: rgba(8, 20, 17, 0.45);
+}
+
+@media (max-width: 960px) {
+  .layout__topo {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    height: 60px;
+    padding: 0 12px;
+    border-bottom: 1px solid var(--color-border);
+    background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+    backdrop-filter: blur(10px);
+  }
+
+  .layout__topo .botao-icone {
+    width: 42px;
+    height: 42px;
+    color: var(--color-text);
+  }
+
+  .layout__marca {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-titulo);
+    font-size: 1.15rem;
+  }
+
+  .layout__conteudo {
+    margin-left: 0;
+    padding: 28px 20px 56px;
+  }
+}
+
+@media (max-width: 480px) {
+  .layout__conteudo {
+    padding: 22px 14px 48px;
+  }
+}

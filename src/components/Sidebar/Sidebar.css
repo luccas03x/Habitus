@@ -1,0 +1,120 @@
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: var(--sidebar-width);
+  padding: 22px 16px 16px;
+  border-right: 1px solid var(--color-pine-border);
+  background: var(--color-pine);
+  color: var(--color-pine-text);
+  overflow-y: auto;
+}
+
+.sidebar__marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 6px;
+}
+
+.sidebar__marca div {
+  display: grid;
+}
+
+.sidebar__marca strong {
+  font-family: var(--font-titulo);
+  font-size: 1.35rem;
+  font-weight: 750;
+  line-height: 1.1;
+}
+
+.sidebar__marca span {
+  color: var(--color-pine-muted);
+  font-size: 0.84rem;
+}
+
+.sidebar__novo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  border-radius: 999px;
+  background: #e8f5ee;
+  color: #123b34;
+  font-weight: 700;
+  transition: background var(--transition);
+}
+
+.sidebar__novo:hover {
+  background: #ffffff;
+}
+
+.sidebar__links {
+  display: grid;
+  gap: 2px;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar__link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 12px;
+  color: var(--color-pine-muted);
+  font-size: 0.97rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: left;
+  transition: background var(--transition), color var(--transition);
+}
+
+.sidebar__link span {
+  flex: 1;
+}
+
+.sidebar__link small {
+  color: inherit;
+  font-size: 0.82rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.85;
+}
+
+.sidebar__link:hover {
+  background: var(--color-pine-hover);
+  color: var(--color-pine-text);
+}
+
+.sidebar__link.active {
+  background: var(--color-pine-active);
+  color: #ffffff;
+}
+
+.sidebar__rodape {
+  display: grid;
+  gap: 2px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-pine-border);
+}
+
+@media (max-width: 960px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 220ms ease;
+    box-shadow: none;
+  }
+
+  .sidebar--aberto {
+    transform: none;
+    box-shadow: var(--shadow-lg);
+  }
+}

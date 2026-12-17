@@ -1,0 +1,131 @@
+:root {
+  --font-titulo: "Bricolage Grotesque Variable", "Segoe UI", system-ui, sans-serif;
+  --font-texto: "Figtree Variable", "Segoe UI", system-ui, sans-serif;
+
+  --color-bg: #edf2ef;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f4f7f5;
+  --color-border: #dbe4df;
+  --color-border-strong: #c2cfc8;
+
+  --color-text: #13211d;
+  --color-text-soft: #4a5a54;
+  --color-text-muted: #7f8f88;
+
+  --color-primary: #1b7a5e;
+  --color-primary-hover: #13654d;
+  --color-primary-soft: #dff0e8;
+  --color-on-primary: #ffffff;
+
+  /* Menu lateral */
+  --color-pine: #123b34;
+  --color-pine-text: #e8f1ed;
+  --color-pine-muted: #94b4a9;
+  --color-pine-hover: rgba(255, 255, 255, 0.07);
+  --color-pine-active: rgba(255, 255, 255, 0.12);
+  --color-pine-border: rgba(255, 255, 255, 0.1);
+
+  --color-streak: #c77a00;
+  --color-streak-soft: #fdf1dc;
+  --color-danger: #cf3439;
+  --color-danger-hover: #b3272c;
+  --color-danger-soft: #fdeaea;
+
+  --color-focus: #2f9c78;
+  --color-toast-bg: #13211d;
+  --color-toast-text: #f2f7f4;
+
+  /* Escala do calendário: um tom de verde, do claro ao escuro */
+  --heat-0: #e4ebe7;
+  --heat-1: #c6e6d6;
+  --heat-2: #8fd0b0;
+  --heat-3: #4fae86;
+  --heat-4: #1b7a5e;
+  --heat-texto-escuro: #13211d;
+  --heat-texto-claro: #ffffff;
+
+  /* Cores dos hábitos */
+  --h-azul: #257de0;
+  --h-laranja: #f47230;
+  --h-agua: #00b894;
+  --h-amarelo: #f2a600;
+  --h-rosa: #ee7fac;
+  --h-verde: #008a17;
+  --h-violeta: #6a4ce2;
+  --h-vermelho: #ec4647;
+
+  --sidebar-width: 264px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(19, 33, 29, 0.05);
+  --shadow-lg: 0 24px 60px rgba(19, 33, 29, 0.18);
+
+  --transition: 160ms ease;
+  color-scheme: light;
+}
+
+:root[data-tema="escuro"] {
+  --color-bg: #0b1513;
+  --color-surface: #12201c;
+  --color-surface-soft: #172823;
+  --color-border: #22362f;
+  --color-border-strong: #2f4840;
+
+  --color-text: #e3ece8;
+  --color-text-soft: #a7b9b1;
+  --color-text-muted: #6f857c;
+
+  --color-primary: #3db389;
+  --color-primary-hover: #52c39a;
+  --color-primary-soft: rgba(61, 179, 137, 0.14);
+  --color-on-primary: #08120f;
+
+  --color-pine: #08110f;
+  --color-pine-text: #dfeae5;
+  --color-pine-muted: #7d978d;
+  --color-pine-border: rgba(255, 255, 255, 0.07);
+
+  --color-streak: #f2b33d;
+  --color-streak-soft: rgba(242, 179, 61, 0.12);
+  --color-danger: #f0585c;
+  --color-danger-hover: #f37377;
+  --color-danger-soft: rgba(240, 88, 92, 0.12);
+
+  --color-focus: #52c39a;
+  --color-toast-bg: #213530;
+  --color-toast-text: #eef5f1;
+
+  --heat-0: #1a2b26;
+  --heat-1: #1d4537;
+  --heat-2: #22694f;
+  --heat-3: #2f9270;
+  --heat-4: #54c79b;
+  --heat-texto-escuro: #08120f;
+  --heat-texto-claro: #eef5f1;
+
+  --h-azul: #338ced;
+  --h-laranja: #e76624;
+  --h-agua: #00a888;
+  --h-amarelo: #d28e05;
+  --h-rosa: #e24d8b;
+  --h-verde: #0aac23;
+  --h-violeta: #9887ef;
+  --h-vermelho: #eb6263;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+
+/* Cada hábito recebe a sua cor pela classe cor--nome */
+.cor--azul { --cor: var(--h-azul); }
+.cor--laranja { --cor: var(--h-laranja); }
+.cor--agua { --cor: var(--h-agua); }
+.cor--amarelo { --cor: var(--h-amarelo); }
+.cor--rosa { --cor: var(--h-rosa); }
+.cor--verde { --cor: var(--h-verde); }
+.cor--violeta { --cor: var(--h-violeta); }
+.cor--vermelho { --cor: var(--h-vermelho); }

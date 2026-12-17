@@ -1,0 +1,73 @@
+.semana {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.semana > .botao-icone:disabled {
+  opacity: 0.3;
+}
+
+.semana__dias {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  padding: 0;
+  list-style: none;
+}
+
+.semana__dia {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 10px 0 8px;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  color: var(--color-text-soft);
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.semana__dia:hover {
+  background: var(--color-surface);
+}
+
+.semana__dia--atual {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--color-text);
+}
+
+.semana__nome {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.semana__numero {
+  font-family: var(--font-titulo);
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.semana__dia--hoje .semana__numero {
+  color: var(--color-primary);
+}
+
+@media (max-width: 480px) {
+  .semana {
+    gap: 0;
+  }
+
+  .semana > .botao-icone {
+    width: 28px;
+  }
+
+  .semana__dia {
+    padding: 8px 0 6px;
+    border-radius: 12px;
+  }
+}

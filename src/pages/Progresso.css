@@ -1,0 +1,442 @@
+.numeros {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  overflow: hidden;
+}
+
+.numeros > div {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 22px;
+}
+
+.numeros > div + div {
+  border-left: 1px solid var(--color-border);
+}
+
+.numeros dt {
+  order: 1;
+  color: var(--color-text-soft);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.numeros dd {
+  order: 2;
+  margin: 6px 0 2px;
+  font-family: var(--font-titulo);
+  font-size: 2.3rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.numeros dd span {
+  color: var(--color-text-muted);
+  font-size: 0.5em;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.numeros small {
+  order: 3;
+  overflow: hidden;
+  color: var(--color-text-muted);
+  font-size: 0.84rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.numeros__sequencia {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.numeros__sequencia svg {
+  color: var(--color-streak);
+}
+
+.bloco {
+  display: grid;
+  gap: 20px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.bloco__topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+
+/* ---------- Mapa das semanas ---------- */
+
+.mapa {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 34px 2px 4px;
+  margin-top: -30px;
+}
+
+.mapa__dias {
+  display: grid;
+  grid-template-rows: 16px repeat(7, 1fr);
+  gap: 4px;
+  color: var(--color-text-muted);
+  font-size: 0.74rem;
+}
+
+.mapa__dias::before {
+  content: "";
+}
+
+.mapa__dias span {
+  display: flex;
+  align-items: center;
+}
+
+.mapa__grade {
+  display: grid;
+  grid-template-columns: repeat(20, minmax(16px, 1fr));
+  gap: 4px;
+  flex: 1;
+  min-width: 440px;
+}
+
+.mapa__coluna {
+  display: grid;
+  grid-template-rows: 16px repeat(7, auto);
+  gap: 4px;
+}
+
+.mapa__mes {
+  color: var(--color-text-muted);
+  font-size: 0.74rem;
+  white-space: nowrap;
+  overflow: visible;
+}
+
+.mapa__dia {
+  position: relative;
+  aspect-ratio: 1;
+  max-height: 34px;
+  border-radius: 4px;
+}
+
+.mapa__dia--futuro {
+  background: transparent;
+}
+
+.mapa__dia--sem {
+  background: var(--color-surface-soft);
+  box-shadow: inset 0 0 0 1px var(--color-border);
+}
+
+.mapa__dia--hoje {
+  box-shadow: inset 0 0 0 2px var(--color-text);
+}
+
+.mapa__dia:not(.mapa__dia--futuro):hover {
+  box-shadow: 0 0 0 2px var(--color-text);
+}
+
+.mapa__dia[data-dica]:hover::after,
+.mapa__dia[data-dica]:focus-visible::after {
+  content: attr(data-dica);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  z-index: 5;
+  transform: translateX(-50%);
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: var(--color-toast-bg);
+  color: var(--color-toast-text);
+  font-size: 0.8rem;
+  font-weight: 550;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* ---------- Barras dos últimos 30 dias ---------- */
+
+.barras__leitura {
+  min-height: 1.5em;
+  color: var(--color-text);
+  font-size: 0.92rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.barras {
+  display: flex;
+  gap: 10px;
+}
+
+.barras__eixo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 180px;
+  margin-top: -7px;
+  color: var(--color-text-muted);
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.barras__area {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.barras__grade {
+  position: absolute;
+  inset: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 180px;
+  pointer-events: none;
+}
+
+.barras__grade span {
+  border-top: 1px solid var(--color-border);
+}
+
+.barras__grade span:last-child {
+  border-top-color: var(--color-border-strong);
+}
+
+.barras__lista {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(30, 1fr);
+  padding: 0;
+  list-style: none;
+}
+
+.barras__lista li {
+  position: relative;
+  display: grid;
+}
+
+.barras__coluna {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 180px;
+  padding: 0 1px;
+  border-radius: 6px 6px 0 0;
+}
+
+.barras__coluna:hover,
+.barras__coluna--ativa {
+  background: color-mix(in srgb, var(--color-primary) 8%, transparent);
+}
+
+.barras__barra {
+  width: min(70%, 14px);
+  border-radius: 4px 4px 0 0;
+  background: var(--color-primary);
+  transition: height 300ms ease;
+}
+
+.barras__barra--hoje {
+  background: color-mix(in srgb, var(--color-primary) 45%, var(--color-surface));
+}
+
+.barras__data {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--color-text-muted);
+  font-size: 0.74rem;
+  white-space: nowrap;
+}
+
+.barras {
+  padding-bottom: 22px;
+}
+
+/* ---------- Tabela por hábito ---------- */
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabela thead th {
+  padding: 0 10px 10px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.tabela tbody tr + tr > * {
+  border-top: 1px solid var(--color-border);
+}
+
+.tabela th[scope="row"],
+.tabela td {
+  padding: 12px 10px;
+  vertical-align: middle;
+}
+
+.tabela th[scope="row"] {
+  font-weight: 600;
+  text-align: left;
+}
+
+.tabela__habito {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tabela__habito span {
+  display: grid;
+}
+
+.tabela small {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  font-weight: 450;
+}
+
+.tabela__taxa {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 150px;
+}
+
+.tabela__trilho {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--cor) 16%, var(--color-surface));
+}
+
+.tabela__trilho span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--cor);
+}
+
+.tabela__taxa strong {
+  width: 3.2em;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.tabela__sequencia,
+.tabela__recorde {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-text-soft);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tabela__sequencia svg,
+.tabela__recorde svg {
+  color: var(--color-text-muted);
+}
+
+.tabela__sequencia--quente {
+  color: var(--color-streak);
+  font-weight: 650;
+}
+
+.tabela__sequencia--quente svg {
+  color: var(--color-streak);
+}
+
+@media (max-width: 1100px) {
+  .numeros {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .numeros > div:nth-child(3) {
+    border-left: none;
+  }
+
+  .numeros > div:nth-child(n + 3) {
+    border-top: 1px solid var(--color-border);
+  }
+}
+
+@media (max-width: 640px) {
+  .bloco {
+    padding: 18px 14px;
+  }
+
+  .numeros > div {
+    padding: 16px;
+  }
+
+  .numeros dd {
+    font-size: 1.9rem;
+  }
+
+  .barras__eixo {
+    display: none;
+  }
+
+  .barras__coluna {
+    height: 140px;
+  }
+
+  .barras__grade {
+    height: 140px;
+  }
+
+  .tabela thead {
+    display: none;
+  }
+
+  .tabela tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 84px 78px;
+    align-items: center;
+    padding: 12px 0;
+  }
+
+  .tabela tbody tr + tr {
+    border-top: 1px solid var(--color-border);
+  }
+
+  .tabela tbody tr + tr > * {
+    border-top: none;
+  }
+
+  .tabela th[scope="row"] {
+    grid-column: 1 / -1;
+    padding: 0 0 10px;
+  }
+
+  .tabela td {
+    padding: 0 0 0 12px;
+  }
+
+  .tabela td:first-of-type {
+    padding-left: 0;
+  }
+
+  .tabela__taxa {
+    min-width: 0;
+  }
+}

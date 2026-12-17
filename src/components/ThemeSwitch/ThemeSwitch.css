@@ -1,0 +1,51 @@
+.tema {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  border-radius: 12px;
+  color: var(--color-pine-muted);
+  font-size: 0.94rem;
+  font-weight: 550;
+  text-align: left;
+  transition: background var(--transition), color var(--transition);
+}
+
+.tema:hover {
+  background: var(--color-pine-hover);
+  color: var(--color-pine-text);
+}
+
+.tema > span:nth-child(2) {
+  flex: 1;
+}
+
+.tema__trilho {
+  position: relative;
+  width: 34px;
+  height: 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  transition: background var(--transition);
+}
+
+.tema__bolinha {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform var(--transition);
+}
+
+.tema[aria-checked="true"] .tema__trilho {
+  background: var(--color-primary);
+}
+
+.tema[aria-checked="true"] .tema__bolinha {
+  transform: translateX(14px);
+}

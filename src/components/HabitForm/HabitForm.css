@@ -1,0 +1,204 @@
+.form-habito {
+  display: grid;
+  gap: 18px;
+}
+
+.campo {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  padding: 0;
+  border: none;
+}
+
+.campo > label,
+.campo > legend {
+  padding: 0;
+  margin-bottom: 0;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.campo legend {
+  margin-bottom: 8px;
+}
+
+.campo label span {
+  color: var(--color-text-muted);
+  font-weight: 450;
+}
+
+.campo input:not([type="radio"]),
+.campo select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 13px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.campo input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px var(--color-primary-soft);
+}
+
+.campo input:disabled {
+  background: var(--color-surface-soft);
+}
+
+.campo input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.form-habito__linha {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 12px;
+}
+
+.form-habito__icones {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+  gap: 6px;
+}
+
+.form-habito__icone {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-border);
+  border-radius: 11px;
+  color: var(--color-text-soft);
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.form-habito__icone:hover {
+  border-color: var(--color-border-strong);
+}
+
+.form-habito__icone:has(input:checked) {
+  border-color: var(--cor);
+  background: color-mix(in srgb, var(--cor) 14%, var(--color-surface));
+  color: var(--cor);
+}
+
+.form-habito__icone:has(input:focus-visible),
+.form-habito__cor:has(input:focus-visible),
+.form-habito__periodo:has(input:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.form-habito__cores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.form-habito__cor {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--cor);
+  color: #fff;
+  cursor: pointer;
+}
+
+.form-habito__cor svg {
+  opacity: 0;
+}
+
+.form-habito__cor:has(input:checked) {
+  box-shadow: 0 0 0 3px var(--color-surface), 0 0 0 5px var(--cor);
+}
+
+.form-habito__cor:has(input:checked) svg {
+  opacity: 1;
+}
+
+.form-habito__dias {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.form-habito__dia {
+  min-height: 40px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 11px;
+  color: var(--color-text-soft);
+  font-size: 0.86rem;
+  font-weight: 650;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.form-habito__dia[aria-pressed="true"] {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.form-habito__atalhos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+
+.form-habito__atalhos button {
+  padding: 2px 0;
+  color: var(--color-primary);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.form-habito__atalhos button:hover {
+  text-decoration: underline;
+}
+
+.form-habito__periodos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--color-surface-soft);
+  border: 1px solid var(--color-border);
+}
+
+.form-habito__periodo {
+  display: grid;
+  place-items: center;
+  min-height: 36px;
+  border-radius: 10px;
+  color: var(--color-text-soft);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+}
+
+.form-habito__periodo:has(input:checked) {
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-sm), 0 0 0 1px var(--color-border);
+}
+
+.form-habito__erro {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 420px) {
+  .form-habito__periodo {
+    font-size: 0.78rem;
+  }
+}
