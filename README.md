@@ -13,7 +13,7 @@
 
 ## 📌 Sobre o projeto
 
-O **Habitus** é um app para acompanhar hábitos do dia a dia, feito em **React** com **TypeScript**. É um **projeto pessoal** de **2026**. A ideia veio do **Habit Tracker** que eu usava no **Notion**: uma página com os meus hábitos e um calendário em que eu marcava, dia por dia, o que tinha feito. Quis transformar essa página num app de verdade, com uma interface própria e hábitos comuns que servem para qualquer pessoa.
+O **Habitus** é um app para acompanhar hábitos do dia a dia, feito em **React** com **TypeScript**. É um **projeto pessoal** de **2026**. A ideia veio do **Habit Tracker**, uma página que eu fiz, programei e organizei no **Notion** do jeito que eu queria, com meus hábitos pessoais em que eu marcava, dia após dia, o que eu tinha feito. Quis transformar essa página num app de verdade com uma versão web inclusa, contando com uma interface própria e hábitos comuns que servem para qualquer pessoa.
 
 O app tem:
 
@@ -124,7 +124,6 @@ O app usa endereços com `#` (como `/#/calendario`), porque o GitHub Pages não 
 O Habitus foi feito com a ajuda do Claude. Ele me ajudou a:
 
 - transformar a minha página de Habit Tracker do Notion num app em React e TypeScript, seguindo a mesma organização do [TaskFlow](https://github.com/luccas03x/TaskFlow);
-- fazer o anel do dia, as sequências, o calendário, a página de progresso e o backup em `.json`;
-- testar o app no computador e no celular, nos modos claro e escuro.
+- fazer o anel do dia e as sequências dos dias;
 
-Da minha parte, a ideia e a lista do que o app deveria ter vieram do Habit Tracker que eu já usava no Notion. Escolhi o nome, decidi trocar os meus hábitos pessoais por hábitos comuns e publiquei o projeto no GitHub Pages.
+Da minha parte, a ideia e a lista do que o app deveria ter vieram do Habit Tracker que eu já usava no Notion. Escolhi o nome, decidi trocar os meus hábitos pessoais por hábitos comuns do dia a dia de uma pessoa normal, testei o app no computador e no celular (nos modos claro e escuro), fiz o calendário, a página de progresso, backup em `.json` e publiquei o projeto no GitHub Pages.
