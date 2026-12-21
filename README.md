@@ -125,5 +125,6 @@ O Habitus foi feito com a ajuda do Claude. Ele me ajudou a:
 
 - transformar a minha página de Habit Tracker do Notion num app em React e TypeScript, seguindo a mesma organização do [TaskFlow](https://github.com/luccas03x/TaskFlow);
 - fazer o anel do dia e as sequências dos dias;
+- como importar o backup para o site;
 
-Da minha parte, a ideia e a lista do que o app deveria ter vieram do Habit Tracker que eu já usava no Notion. Fiz o calendário, a página de progresso e o backup em `.json`. Escolhi o nome, decidi trocar os meus hábitos pessoais por hábitos comuns do dia a dia de uma pessoa normal, testei o app no computador e no celular (nos modos claro e escuro) e publiquei o projeto no GitHub Pages.
+Da minha parte, a ideia e a lista do que o app deveria ter vieram do Habit Tracker que eu já usava no Notion. Escolhi o nome, decidi trocar os meus hábitos pessoais por hábitos comuns do dia a dia de uma pessoa normal, testei o app no computador e no celular (nos modos claro e escuro) e publiquei o projeto no GitHub Pages. Fiz também o calendário, a página de progresso e o download do backup em `.json`.
