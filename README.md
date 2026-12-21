@@ -13,7 +13,7 @@
 
 ## 📌 Sobre o projeto
 
-O **Habitus** é um app para acompanhar hábitos do dia a dia, feito em **React** com **TypeScript**. É um **projeto pessoal** de **2026**. A ideia veio do **Habit Tracker** que eu usava no **Notion**: uma página com os meus hábitos e um calendário em que eu marcava, dia por dia, o que tinha feito. Eu fiz, programei e organizei esse Habit Tracker do meu jeito, mas mesmo assim ainda achava ele limitado: no Notion eu não tinha a mesma liberdade que tenho quando faço um site. Por isso, quis transformar essa página num app de verdade, com uma interface própria e hábitos comuns que servem para qualquer pessoa.
+O **Habitus** é um app para acompanhar hábitos do dia a dia, feito em **React** com **TypeScript**. É um **projeto pessoal** de **2026**. A ideia veio do **Habit Tracker** que eu usava no **Notion**: uma página com os meus hábitos e um calendário em que eu marcava, dia por dia, o que tinha feito. Eu fiz, programei e organizei esse Habit Tracker do meu jeito, mas mesmo assim ainda achava ele limitado: no Notion eu não tinha a mesma liberdade que tenho quando faço um site. Eu não conseguia escolher a hora do dia em que cada hábito era feito, nem limitar um hábito a alguns dias da semana: todos os dias tinham exatamente os mesmos hábitos. Acrescentar ou excluir um hábito dava muito trabalho, porque eu tinha que criar uma tabela nova, copiar e colar os hábitos e recalcular o progresso do dia, que inclusive dava problema direto. Por isso, quis transformar essa página num app de verdade, com uma interface própria e hábitos comuns que servem para qualquer pessoa.
 
 O app tem:
 
